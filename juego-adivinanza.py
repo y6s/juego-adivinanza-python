@@ -2,6 +2,8 @@ import random
 
 numero_secreto = random.randint(0, 100)
 adivinado = False
+cant_intentos = 0
+cant_max_intentos = 5
 
 print("Bienvenido al juego de adivinar numero secreto")
 
@@ -15,3 +17,7 @@ while not adivinado:
         print ("El numero es mayor al ingresado")
     else:
         print ("El numero es menor al ingresado")
+    cant_intentos += 1 #guarda cantidad de intentos hasta llegar a 5
+
+if not cant_intentos < cant_max_intentos:
+    print("Game over, no pudiste adivinar dentro de los intentos")
