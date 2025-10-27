@@ -7,7 +7,7 @@ cant_max_intentos = 5
 
 print("Bienvenido al juego de adivinar numero secreto")
 
-while not adivinado:
+while not adivinado and cant_intentos < cant_max_intentos:
     numero = int(input("Introduce un numero del 1 al 99: "))
 
     if numero == numero_secreto:
